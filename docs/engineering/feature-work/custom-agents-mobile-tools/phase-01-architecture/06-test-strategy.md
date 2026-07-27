@@ -1,5 +1,5 @@
 # Test Strategy
-Status: Proposed
+Status: Accepted
 Owner: Co-Engineer
 Last updated: 2026-07-27
 Phase: 1D - Test strategy

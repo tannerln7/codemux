@@ -2,7 +2,7 @@
 Status: Active
 Owner: Co-Engineer
 Last updated: 2026-07-27
-Phase: 1F - Synthesis and gate
+Phase: 2A - Agent backend runtime preflight
 Depends on: README.md
 Supersedes: None
 
@@ -20,5 +20,6 @@ This register contains only durable project risks. Evidence and mitigations will
 | AGENT-904 | Open | Parsing local Markdown/YAML definitions may diverge from the Copilot CLI's undocumented edge behavior. | Use a maintained parser, strict supported subset, isolated fixtures, and explicit scope; do not claim remote/plugin/org discovery. |
 | MOB-902 | Open | Browser history and visual-viewport behavior can differ between Chromium and iOS Safari. | Use tagged history state, feature-detect `visualViewport`, and require real-iPhone smoke before release readiness. |
 | AGENT-905 | Accepted | First release excludes profiles declaring per-agent MCP or skills. | This avoids unreviewed external configuration/capability expansion; future support requires a dedicated trust design. |
+| AGENT-906 | Open | A noninteractive custom-agent runtime probe can read or write the default Copilot data home, or remain unauthenticated, preventing reproducible lifecycle evidence and risking interference with another installation. | Require separately authorized noninteractive authentication remediation, a dedicated temporary data root and fixture root, and sanitized before/after isolation evidence before a fresh `AGENT-001` rerun. |
 
-**Accepted risk:** None at Phase 0.
+**Accepted risks:** `AGENT-903` (duplicate user/project precedence) and `AGENT-905` (per-agent MCP/skills exclusion) are accepted for the first release; their treatments are recorded above.
